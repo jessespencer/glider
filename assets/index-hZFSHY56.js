@@ -55,7 +55,7 @@ var Wn=Object.defineProperty;var Un=(e,t,n)=>t in e?Wn(e,t,{enumerable:!0,config
       is open under the MIT License.</p>
 
     <h3>This tribute</h3>
-    <p>Built by <a href="https://jessespencer.dev/" target="_blank" rel="noopener">Jesse Destroys</a>.
+    <p>Built by <a href="https://jessespencer.dev/" target="_blank" rel="noopener">Jesse Spencer</a>.
       <a href="https://github.com/jessespencer/glider" target="_blank" rel="noopener">Source on GitHub</a>.</p>
 `,Kn=`
     <h2>Fly the paper plane out of the house</h2>
