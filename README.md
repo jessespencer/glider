@@ -27,7 +27,7 @@ Some details are best guesses where the original files don't say, like which ene
 
 This tribute isn't affiliated with or endorsed by John Calhoun or Soft Dorothy LLC. Play the real thing: [Glider for Mac](https://apps.apple.com/us/app/glider/id482536700?mt=12), or Glider Classic for iPhone and iPad. Calhoun's own [Glider 4.0 source](https://github.com/softdorothy/Glider4) is under the MIT License.
 
-Built by [Jesse Destroys](https://jessespencer.dev/).
+Built by [Jesse Spencer](https://jessespencer.dev/).
 
 ## Run it locally
 
